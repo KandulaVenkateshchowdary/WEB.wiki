@@ -20,7 +20,7 @@ Code:  [home](https://github.com/KandulaVenkatesh/WEB/blob/master/Assignment3/We
 
 # TASK2 
 
-Code: [Ined.html](https://github.com/KandulaVenkatesh/WEB/blob/master/Assignment3/Twitter/index.html)
+Code: [Index.html](https://github.com/KandulaVenkatesh/WEB/blob/master/Assignment3/Twitter/index.html)
 
 ![](https://github.com/KandulaVenkatesh/WEB/blob/master/Assignment3/Documentation/TwitterFriends.PNG)
 
